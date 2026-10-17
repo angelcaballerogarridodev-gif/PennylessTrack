@@ -1,0 +1,1 @@
+\# Archivos de entorno y secretos .env .env.\* \*.pem \*.key # Dependencias y compilación node\_modules/ dist/ build/ bin/ # Archivos del sistema operativo e IDEs .vscode/ .idea/ .DS\_Store Thumbs.db # Logs \*.log
